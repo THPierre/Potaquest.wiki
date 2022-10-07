@@ -7,6 +7,6 @@ The team was composed of one game designer, one programmer and two game artists/
 
 # Story
 
-The game retrace the story of Ambo, the King of the potatoes, in his quest of findings his friends and family, that were captured by a mysterious threat
-
-
+The game retrace the story of Ambo, the King of the potatoes, in his quest of findings his friends and family, that were captured by a mysterious threat.
+the character can manipulate objects with his telekinetic powers
+![Ambo_Magic](https://user-images.githubusercontent.com/32509733/194547011-f0f5811a-6e04-490c-8204-2a0315886127.gif)
