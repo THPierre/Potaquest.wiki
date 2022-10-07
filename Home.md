@@ -16,6 +16,9 @@ The gameplay is a 2D puzzle game with plateformer elements. The Levels are compo
 
 The player has a simple pathfinding script to make it move through the level. It can walk, jump over a hole of 1 block and can climb up 1 block. If there is a hole of more than two blocks, or a wall of more than 2 blocks, the player will stop itself from moving, and that means that you need to moves some objects or trigger something to advance forward in the level.
 
+The most present block in the game are the statics block. Those blocks cannot be moved by player. However, the gravity static can fall, but cannot be interacted with.
 There is several blocks you can interact with in the game. The most present are the blocks with a lighter color, so you can distinguish them from the blocks that can't be interacted with. You can move them by selecting them and then tap the grid that will appear to make the block move to that location. The most basic one does not have gravity, meaning it will float if you move it in the air, 
 
 However, there is a movable block affected by gravity. That means if you move this block, it will fall off until it reaches the ground. This block can be used to triggers mushrooms, that act as buttons, that open doors when triggered (These doors can also act as bridges in some harder levels). You need to make the gravity blocks fall on the mushroom to trigger it.
+
+There is two types of mushrooms. one that can be only activated once, meaning that even if you move away the gravity block, the mushroom will stay crushed and won't reopen/reclose its depending gates objects, and one that can be reactivated, meaning it will reopen or reclose its gates when its is no longer crushed by a gravity block.
