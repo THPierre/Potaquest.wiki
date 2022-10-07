@@ -1,6 +1,6 @@
 # **Summary**
 
-Potaquest is a school project made on Unity and running on android. This project was made by the Potateam, a team composed of me and 3 other students of the L3di degree, focused on video game creation.
+Potaquest is a school project made on Unity and running on android. This project was made by the Potateam, a team composed of me and 3 other students of the L3di degree, focused on video game creation. I was in charge of programming and asses integration. The team was made of Nino Intsaby, who was in charge of game design, Jade Brunea, who was in charge of 3D and 2D visuals in the game, and Gwen Le Beau, who was in charge of 3D and 2D Animations
 
 Potaquest is a 2D puzzle game in a 3D scene to add depth to the levels, made in Unity and running on Android. 
 The team was composed of one game designer, one programmer and two game artists/animators. 
